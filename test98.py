@@ -1,0 +1,10 @@
+set1={1,3,4,6}
+set2={13,23,1,36,4,5,6}
+set3={1123,31,1,23,62,5,6}
+result=set1.intersection(set2,set3)
+unionset=set1.union(set2)
+popset=set1.pop()
+print(result)
+print(unionset)
+print(popset)
+print(set1)
